@@ -1,0 +1,8 @@
+.env
+*.sql
+*.zip
+*.bak
+site/config.local.php
+site/.env
+
+*.tar
